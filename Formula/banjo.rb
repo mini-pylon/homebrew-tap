@@ -1,30 +1,30 @@
 class Banjo < Formula
-  desc "Fast, extensible TUI Markdown reader with native Rex integration"
+  desc "Fast terminal Markdown reader with review comments and multiplexer integration"
   homepage "https://github.com/mini-pylon/banjo"
-  version "0.2.0"
+  version "0.3.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/mini-pylon/banjo/releases/download/v0.2.0/banjo-v0.2.0-aarch64-apple-darwin.tar.gz"
-      sha256 "972306d1340e377588860bfb1ab948dfa0cffef4c0bac5e5171f898debe76fc8"
+      url "https://github.com/mini-pylon/banjo/releases/download/v0.3.0/banjo-v0.3.0-aarch64-apple-darwin.tar.gz"
+      sha256 "8db453c2a05775b363c4563861d8c396ad165ab9a651ae15bfc4852559596d96"
     end
 
     on_intel do
-      url "https://github.com/mini-pylon/banjo/releases/download/v0.2.0/banjo-v0.2.0-x86_64-apple-darwin.tar.gz"
-      sha256 "1ac5380c0919d79c757c7b98cdaba289ccde4b706ce91df4aeb71abd91dfcb52"
+      url "https://github.com/mini-pylon/banjo/releases/download/v0.3.0/banjo-v0.3.0-x86_64-apple-darwin.tar.gz"
+      sha256 "d5ed3c6054b971aa016b4df572b3e3b1fd8ea899413abf7f4348648a0219a361"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/mini-pylon/banjo/releases/download/v0.2.0/banjo-v0.2.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "c8582137ebad8d41d36e8a9be2fbf9cd640268a15b9ee2639ac7b0634584035"
+      url "https://github.com/mini-pylon/banjo/releases/download/v0.3.0/banjo-v0.3.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "a2316676c4812b5f8f7d6b74680b6edbd8853ff23210e7e4437d5ec3cbdc06a3"
     end
 
     on_intel do
-      url "https://github.com/mini-pylon/banjo/releases/download/v0.2.0/banjo-v0.2.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "86240753d3cc1fdc583e22ec770c9611e83e470909a0fb73c867fa174ac6abad"
+      url "https://github.com/mini-pylon/banjo/releases/download/v0.3.0/banjo-v0.3.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "3840ac9f7ccc288ce60f01589575cbdbfda32ee2e6f0b64f0176be664cd17657"
     end
   end
 
